@@ -1,0 +1,32 @@
+{
+  "openproject_url": "OPEN_PROJECT_URL",
+  "api_token": "YOUR_PROJECT_API_TOKEN",
+  "project_id": PROJECT_ID,
+  "csv_file": "SAMPLE.csv",
+"user_map": {
+    "custom_user": 1,
+    "custom_user2": 2
+  },
+
+  "status_map": {
+    "New": 1,
+    "In Progress": 2,
+    "Closed": 3
+  },
+
+  "priority_map": {
+    "Low": 7,
+    "Normal": 8,
+    "immediate": 10,
+    "High": 9
+  },
+
+  "type_map": {
+    "Task": 1,
+    "Milestone":2,
+    "Summary task": 3
+  }
+
+  // add custom maps in here following the same format, make sure to use the correct name/numbers in your project
+  // remove this comment when executing script
+}
